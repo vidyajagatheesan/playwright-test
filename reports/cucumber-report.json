@@ -1,0 +1,424 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "booking-a-product;user-books-a-product-successfully",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "User books a product successfully",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2970049499
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is on the product page"
+          },
+          {
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "the user selects a product and clicks on \"Book Now\""
+          },
+          {
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "the booking confirmation page should be displayed"
+          },
+          {
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "the user should see a message\"Booking successfully\""
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 13685799
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "booking-a-product",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Booking a product",
+    "tags": [],
+    "uri": "features\\booking.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-application;testing-successful-login-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Testing successful login with valid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2726384799
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "ambiguous",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "the user is on the login page"
+          },
+          {
+            "result": {
+              "status": "ambiguous",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "the user is on the login page"
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "clicks on the login button",
+            "match": {
+              "location": "features\\step-definitions\\successfulLogin.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the user should be redirected to the dashboard page",
+            "match": {
+              "location": "features\\step-definitions\\successfulLogin.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 12433499
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@successful",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-application;testing-unsuccessful-login",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Testing unsuccessful login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2683803600
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3578379300
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "the user is on the login pages",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 48141299
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "the user enters \"invalidUser1@gmail.com\" and \"wrongpass1\"",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:14"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 482541699
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "clicks on the login-buttons",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:19"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 58415199,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Login wasunsuccessful. Please correct the errors and try again.\u001b[39m\n\u001b[31m+ Login was\u001b[7m \u001b[27munsuccessful. Please correct the errors and try again.\u001b[39m\n\u001b[31m+ No customer account found\u001b[39m\n\u001b[31m+\u001b[39m\n    at captureRawStack (C:\\Automation testing\\web automation testing\\node_modules\\playwright-core\\lib\\coreBundle.js:9681:17)\n    at callMatcherAsStep (C:\\Automation testing\\web automation testing\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toBe (C:\\Automation testing\\web automation testing\\node_modules\\playwright\\lib\\matchers\\expect.js:13300:23)\n    at World.<anonymous> (C:\\Automation testing\\web automation testing\\features\\step-definitions\\unSuccessfulLogin.ts:26:26)"
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "an error message should be displayed",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:24"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 9991099
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@UnSuccessful",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-application;testing-unsuccessful-login",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Testing unsuccessful login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2696042599
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3772584599
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "the user is on the login pages",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 46204799
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "the user enters \"invalidUser2@gmail.com\" and \"wrongpass2\"",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:14"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 499862699
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "clicks on the login-buttons",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:19"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 46827499,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Login wasunsuccessful. Please correct the errors and try again.\u001b[39m\n\u001b[31m+ Login was\u001b[7m \u001b[27munsuccessful. Please correct the errors and try again.\u001b[39m\n\u001b[31m+ No customer account found\u001b[39m\n\u001b[31m+\u001b[39m\n    at captureRawStack (C:\\Automation testing\\web automation testing\\node_modules\\playwright-core\\lib\\coreBundle.js:9681:17)\n    at callMatcherAsStep (C:\\Automation testing\\web automation testing\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toBe (C:\\Automation testing\\web automation testing\\node_modules\\playwright\\lib\\matchers\\expect.js:13300:23)\n    at World.<anonymous> (C:\\Automation testing\\web automation testing\\features\\step-definitions\\unSuccessfulLogin.ts:26:26)"
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "an error message should be displayed",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:24"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 14331900
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@UnSuccessful",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-application;testing-unsuccessful-login",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Testing unsuccessful login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3204173800
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3768452800
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "the user is on the login pages",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 43219300
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "the user enters \"invalidUser3@gmail.com\" and \"wrongpass3\"",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:14"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 464083800
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "clicks on the login-buttons",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:19"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 53523100,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Login wasunsuccessful. Please correct the errors and try again.\u001b[39m\n\u001b[31m+ Login was\u001b[7m \u001b[27munsuccessful. Please correct the errors and try again.\u001b[39m\n\u001b[31m+ No customer account found\u001b[39m\n\u001b[31m+\u001b[39m\n    at captureRawStack (C:\\Automation testing\\web automation testing\\node_modules\\playwright-core\\lib\\coreBundle.js:9681:17)\n    at callMatcherAsStep (C:\\Automation testing\\web automation testing\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toBe (C:\\Automation testing\\web automation testing\\node_modules\\playwright\\lib\\matchers\\expect.js:13300:23)\n    at World.<anonymous> (C:\\Automation testing\\web automation testing\\features\\step-definitions\\unSuccessfulLogin.ts:26:26)"
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "an error message should be displayed",
+            "match": {
+              "location": "features\\step-definitions\\unSuccessfulLogin.ts:24"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 11582299
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@UnSuccessful",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-application",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login application",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
